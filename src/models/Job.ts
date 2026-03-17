@@ -8,6 +8,7 @@ const JobSchema = new mongoose.Schema({
   category: { type: String, required: true }, // e.g., Engineering, Design, Marketing
   description: { type: String, required: true },
   salary: { type: String },
+  employerId: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true },
   postedAt: { type: Date, default: Date.now },
 });
 
